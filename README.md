@@ -1,5 +1,5 @@
 # Mushaf
-## Autonomous AI Company Operating System
+## Supervised Multi-Agent AI Company System
 
 Mushaf is an AI-powered system designed to manage and carry out work like a company.
 
