@@ -1,0 +1,235 @@
+.settings-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: rgba(3, 8, 18, 0.78);
+  backdrop-filter: blur(10px);
+}
+
+.settings-modal {
+  width: min(560px, 100%);
+  max-height: calc(100vh - 64px);
+  overflow: hidden;
+  border: 1px solid rgba(84, 223, 255, 0.24);
+  border-radius: 12px;
+  background: rgba(10, 17, 29, 0.97);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.45);
+}
+
+.settings-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.settings-modal-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.settings-modal-heading > div:last-child > span {
+  display: block;
+  margin-bottom: 3px;
+  color: #54dfff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.settings-modal-heading h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.settings-modal-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(84, 223, 255, 0.25);
+  border-radius: 9px;
+  color: #54dfff;
+  background: rgba(84, 223, 255, 0.08);
+}
+
+.settings-close-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  color: #8d96a8;
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+}
+
+.settings-close-button:hover {
+  color: #fff;
+  border-color: rgba(84, 223, 255, 0.3);
+}
+
+.settings-modal-body {
+  max-height: 55vh;
+  overflow-y: auto;
+  padding: 22px;
+}
+
+.settings-editor-field {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.settings-editor-field > span {
+  display: block;
+  margin-bottom: 7px;
+  color: #aeb6c5;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.settings-editor-field input,
+.settings-editor-field select {
+  width: 100%;
+  box-sizing: border-box;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  outline: none;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.045);
+  font: inherit;
+  font-size: 13px;
+}
+
+.settings-editor-field input:focus,
+.settings-editor-field select:focus {
+  border-color: rgba(84, 223, 255, 0.5);
+  box-shadow: 0 0 0 3px rgba(84, 223, 255, 0.07);
+}
+
+.settings-editor-field select option {
+  color: #fff;
+  background: #101927;
+}
+
+.settings-toggle-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 52px;
+  padding: 0 13px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.settings-toggle-row > span {
+  color: #d9dee7;
+  font-size: 12px;
+}
+
+.settings-toggle {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  padding: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+
+.settings-toggle span {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #8992a2;
+  transition: transform 0.18s ease;
+}
+
+.settings-toggle.active {
+  border-color: rgba(84, 223, 255, 0.45);
+  background: rgba(84, 223, 255, 0.18);
+}
+
+.settings-toggle.active span {
+  background: #54dfff;
+  transform: translateX(16px);
+}
+
+.settings-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.settings-save-status {
+  color: #54dfff;
+  font-size: 11px;
+}
+
+.settings-modal-actions {
+  display: flex;
+  gap: 9px;
+}
+
+.settings-cancel-button,
+.settings-save-button {
+  height: 36px;
+  padding: 0 15px;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.settings-cancel-button {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #aeb6c5;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.settings-save-button {
+  border: 1px solid rgba(84, 223, 255, 0.4);
+  color: #061019;
+  background: #54dfff;
+}
+
+.settings-cancel-button:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.settings-save-button:hover {
+  filter: brightness(1.08);
+}
+
+.settings-cancel-button:disabled,
+.settings-save-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
